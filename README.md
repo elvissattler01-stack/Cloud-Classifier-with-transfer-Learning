@@ -74,16 +74,16 @@ Das Skript speichert beziehungsweise erzeugt im Projektordner:
 
     accuracy                           0.90       192
     macro avg       0.91      0.90      0.90       192
-      weighted avg       0.91      0.90      0.90       192
-
-Confusion matrix:
-[[23  6  0  0  0  0  0]
- [ 0 45  2  0  0  0  0]
- [ 3  1 21  1  0  0  0]
- [ 0  0  1 40  1  0  0]
- [ 0  0  0  0  5  0  0]
- [ 2  2  0  0  0 14  0]
- [ 0  0  0  0  0  0 25]]
+    weighted avg    0.91      0.90      0.90       192
+    
+    Confusion matrix:
+    [[23  6  0  0  0  0  0]
+     [ 0 45  2  0  0  0  0]
+     [ 3  1 21  1  0  0  0]
+     [ 0  0  1 40  1  0  0]
+     [ 0  0  0  0  5  0  0]
+     [ 2  2  0  0  0 14  0]
+     [ 0  0  0  0  0  0 25]]
 Die vorhandene `submit.csv` wird nicht überschrieben.
 
 
