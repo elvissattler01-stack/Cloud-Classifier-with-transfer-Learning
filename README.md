@@ -64,10 +64,6 @@ Das Skript speichert beziehungsweise erzeugt im Projektordner:
 
 Die vorhandene `submit.csv` wird nicht überschrieben.
 
-## Weitere Dateien
-
-- [`Cloud_classifier_CNN.py`](Cloud_classifier_CNN.py) – ursprüngliche CNN-Variante
-- `data_helpers.py`, `model_helpers.py`, `exercise_07_solution.py` und `lenet_training.py` – weitere Übungs- und Hilfsdateien
 
 ## Lizenz und Wettbewerb
 
