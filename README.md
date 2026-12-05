@@ -61,7 +61,29 @@ Das Skript speichert beziehungsweise erzeugt im Projektordner:
 
 - `cloud_classifier_efficientnet.keras` – trainiertes Modell
 - `submission_transfer_learning.csv` – Vorhersagen für die Testbilder, mit den Spalten `id` und `predict`
+ ## Ergebnis
+               precision    recall  f1-score   support
 
+           0       0.82      0.79      0.81        29
+           1       0.83      0.96      0.89        47
+           2       0.88      0.81      0.84        26
+           3       0.98      0.95      0.96        42
+           4       0.83      1.00      0.91         5
+           5       1.00      0.78      0.88        18
+           6       1.00      1.00      1.00        25
+
+    accuracy                           0.90       192
+   macro avg       0.91      0.90      0.90       192
+weighted avg       0.91      0.90      0.90       192
+
+Confusion matrix:
+[[23  6  0  0  0  0  0]
+ [ 0 45  2  0  0  0  0]
+ [ 3  1 21  1  0  0  0]
+ [ 0  0  1 40  1  0  0]
+ [ 0  0  0  0  5  0  0]
+ [ 2  2  0  0  0 14  0]
+ [ 0  0  0  0  0  0 25]]
 Die vorhandene `submit.csv` wird nicht überschrieben.
 
 
