@@ -72,7 +72,7 @@ def make_dataset(frame, training=False, class_weights=None):
 
     return dataset.batch(BATCH_SIZE).prefetch(tf.data.AUTOTUNE)
 
-# function to combine trainable head with pretrained EfficientNetB0 base model, with data augmentation and dropout for regularization
+# function to combine trainable head with pretrained EfficientNetB0 base model, with data augmentation and dropout for regularization and generalization
 def build_model(num_classes):
     inputs = keras.Input(shape=(*IMAGE_SIZE, 3), name="image")
     augmentation = keras.Sequential(
