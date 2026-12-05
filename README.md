@@ -73,8 +73,8 @@ Das Skript speichert beziehungsweise erzeugt im Projektordner:
            6       1.00      1.00      1.00        25
 
     accuracy                           0.90       192
-   macro avg       0.91      0.90      0.90       192
-weighted avg       0.91      0.90      0.90       192
+    macro avg       0.91      0.90      0.90       192
+      weighted avg       0.91      0.90      0.90       192
 
 Confusion matrix:
 [[23  6  0  0  0  0  0]
